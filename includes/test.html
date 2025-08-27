@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHA-256 Encrypt/Decrypt Tool</title>
+    <style>
+        /* CSS styling depende sa gusto mo */
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        h2 {
+            text-align: center;
+        }
+        textarea {
+            width: 100%;
+            margin-bottom: 10px;
+        }
+        button {
+            padding: 10px;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h2>SHA-256 Encrypt/Decrypt Tool</h2>
+    <textarea id="inputText" rows="5" placeholder="Enter text to encrypt or decrypt..."></textarea><br>
+    <button onclick="encrypt()">Encrypt</button>
+    <button onclick="decrypt()">Decrypt</button><br><br>
+    <textarea id="outputText" rows="5" placeholder="Result will appear here..." readonly></textarea>
+
+    <script>
+        // JavaScript functions
+        function encrypt() {
+            var input = document.getElementById('inputText').value;
+            var hash = sha256(input);
+            document.getElementById('outputText').value = hash;
+        }
+
+        function decrypt() {
+            alert("Decryption is not possible with SHA-256. It's a one-way hash function.");
+        }
+
+        function sha256(str) {
+            // Implementing SHA-256 encryption
+            var hash = CryptoJS.SHA256(str).toString(CryptoJS.enc.Hex);
+            return hash;
+        }
+    </script>
+    <!-- Include CryptoJS library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</body>
+</html>

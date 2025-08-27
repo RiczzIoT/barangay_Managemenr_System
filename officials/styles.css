@@ -1,0 +1,167 @@
+/* Form styles */
+main.form-section {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+main.form-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+main.form-section form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main.form-section form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #555;
+}
+
+main.form-section form input[type="text"],
+main.form-section form input[type="email"],
+main.form-section form select {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+main.form-section form input[type="submit"] {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+main.form-section form input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Council styles */
+main.council-section .council {
+    width: 100%;
+    border-radius: 8px;
+    text-align: center;
+    padding: 20px;
+    max-width: 7900px;
+    position: relative;
+}
+
+main.council-section .council-header h1 {
+    font-size: 2em;
+    color: #0056b3;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+main.council-section .row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+main.council-section .row.head .member {
+    flex-basis: 100%;
+}
+
+main.council-section .row.top-tier .member {
+    flex-basis: 45%;
+    margin: 0 2.5%;
+}
+
+main.council-section .row.mid-tier .member {
+    flex-basis: 90%;
+    margin: 0 5%;
+}
+
+main.council-section .row.bottom-tier .member {
+    flex-basis: 20%;
+    margin: 0 2.5%;
+}
+
+main.council-section .member {
+    text-align: center;
+    border-radius: 8px;
+    padding: 36px;
+    transition: box-shadow 0.3s;
+    position: relative;
+}
+
+main.council-section .member h2, 
+main.council-section .member h3 {
+    margin: 10px 0 5px;
+    color: #333;
+    font-size: 1.1em;
+}
+
+main.council-section .member p {
+    margin: 0;
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* Line styles */
+main.council-section .line {
+    position: absolute;
+    background-color: #0056b3;
+}
+
+main.council-section .vertical {
+    width: 2px;
+    height: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+main.council-section .horizontal {
+    height: 2px;
+    width: calc(100% - 2%);
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Specific line positions */
+main.council-section #line-head {
+    top: 174px;
+}
+
+main.council-section #line-top {
+    top: 583px;
+    left: 2.5%;
+    width: 95%;
+}
+
+main.council-section #line-second {
+    top: 305px;
+    left: 37.5%;
+    width: 25%;
+}
+
+main.council-section #line-sk {
+    top: 364px;
+}
+
+main.council-section #line-kagawad {
+    top: 450px;
+    left: 37.5%;
+    width: 55%;
+}
